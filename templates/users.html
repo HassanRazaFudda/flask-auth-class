@@ -1,0 +1,16 @@
+<button>
+    <a href="/logout">logout</a>
+</button>
+
+{{current_user.id}}
+
+<ul>
+    {% for user in data %}
+    <h4>user {{user.id}}</h4>
+    <li>Name: {{user.name}}</li>
+    <li>Email: {{user.email}}</li>
+    <li>Phone: {{user.phone}}</li>
+    <br><br><br>
+    
+    {% endfor %}
+</ul>
